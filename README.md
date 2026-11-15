@@ -1,5 +1,7 @@
 # 📉 Análise de Cancelamento de Clientes (Python)
 
+ **English summary:** Data analysis of a fictional base of 50,000 customers with Python (Pandas, Matplotlib, scikit-learn): data cleaning, churn rate (56.7% on the clean data), charts by risk factor and a decision tree to confirm the findings.
+
 Análise de dados que investiga **por que os clientes de uma empresa de assinaturas cancelam** e **quais ações teriam mais efeito para reduzir os cancelamentos**. Usa `pandas` para tratar e analisar a base, `matplotlib` para os gráficos e `scikit-learn` (árvore de decisão) para confirmar os resultados.
 
 Projeto baseado na **Aula 2 da Jornada Python (Hashtag Treinamentos)**, com correções de método e uma etapa extra de machine learning.
